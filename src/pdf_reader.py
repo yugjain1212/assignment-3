@@ -3,6 +3,7 @@
 from pathlib import Path
 from typing import TypedDict, cast
 
+import os
 import pymupdf
 
 
